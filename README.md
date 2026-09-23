@@ -1,6 +1,6 @@
 # Pratik Mandani
 
-**Embedded & Product Development Engineer | Electronics | Firmware | Industrial Automation | Full-Stack Web Development**  
+**Embedded & Product Development Engineer | Electronics | Firmware | QA / QC | Full-Stack Web Development**  
 📍 Rajkot, Gujarat, India • 🏢 Web & Full-Stack Developer at **Altius Infoway**
 
 ---
