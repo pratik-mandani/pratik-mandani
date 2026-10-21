@@ -79,4 +79,4 @@ Personal Embedded Firmware & Robotics (KOTL Robot — ESP32, OLED, I2S Audio)
 - ✉️ **Email**: [pratikmandani61508@gmail.com](mailto:pratikmandani61508@gmail.com)
 - 📱 **Phone**: [+91 9773427049](tel:+919773427049)
 - 💻 **GitHub**: [github.com/pratik-mandani](https://github.com/pratik-mandani)
-- 💼 **LinkedIn**: *[Placeholder: Configure your profile link]*
+- 💼 **LinkedIn**: (https://www.linkedin.com/in/pratik-mandani/)
